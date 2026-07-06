@@ -1,0 +1,8 @@
+node_modules/
+temporary screenshots/
+server.log
+
+# reference/working files not used by the live site
+axolotlplanet.com_ (1).png
+axolot1.jpeg
+axolot2.jpeg
